@@ -78,6 +78,13 @@ The terminal script requires `GITHUB_TOKEN` for synchronization. If you have an 
 
 ```bash
 gh auth status
+```
+Make sure that `worflow` appears in Token scopes, so that workflow files can be edited. If not, set it with:
+```bash
+gh auth refresh --scopes workflow
+```
+Now export the token
+```bash
 export GITHUB_TOKEN="$(gh auth token)"
 ```
 
